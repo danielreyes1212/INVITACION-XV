@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 760">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d7f0fa"/>
+      <stop offset="1" stop-color="#fffaf0"/>
+    </linearGradient>
+  </defs>
+  <rect width="620" height="760" rx="30" fill="url(#bg)"/>
+  <circle cx="310" cy="340" r="145" fill="#f0c5ad"/>
+  <path d="M183 330c8-111 57-177 127-177 75 0 132 67 133 177-33-31-72-48-132-48-56 0-96 17-128 48Z" fill="#43362e"/>
+  <circle cx="258" cy="347" r="12" fill="#24313a"/>
+  <circle cx="362" cy="347" r="12" fill="#24313a"/>
+  <path d="M270 418c25 18 55 18 80 0" fill="none" stroke="#b76464" stroke-width="8" stroke-linecap="round"/>
+  <path d="M178 240 310 24 442 240Z" fill="#7dd3f7" stroke="#2c91c9" stroke-width="7"/>
+  <circle cx="310" cy="24" r="32" fill="#6fc9ef"/>
+  <text x="310" y="187" text-anchor="middle" font-size="118" font-family="Georgia,serif" font-weight="700" fill="#238bc1" stroke="#fff" stroke-width="3">15</text>
+  <path d="M160 760c16-148 84-226 150-226 70 0 136 80 151 226Z" fill="#fff"/>
+  <text x="310" y="690" text-anchor="middle" font-size="28" font-family="Arial,sans-serif" fill="#0d3b57">REEMPLAZA ESTA IMAGEN</text>
+  <text x="310" y="725" text-anchor="middle" font-size="18" font-family="Arial,sans-serif" fill="#0d3b57">por la foto final de Ivanna</text>
+</svg>
